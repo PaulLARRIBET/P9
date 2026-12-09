@@ -1,0 +1,105 @@
+{
+  "reference_time": "2026-12-04T10:00:00+01:00",
+  "corpus_sha256": "095d20c859341288f48ce00bd1e92e7b48b653f2c78a4604a04c17e63199dc09",
+  "cases": [
+    {
+      "id": "jazz",
+      "question": "Je cherche un spectacle de jazz à Bordeaux le 18 décembre 2026. Peux-tu citer un événement, son lieu et préciser s’il est gratuit ?",
+      "reference": "Freedom Jazz Dance, le 18 décembre 2026 à la Salle des Fêtes Bordeaux Grand Parc. Gratuit, sans réservation.",
+      "expected_uids": [
+        "55702233"
+      ],
+      "checks": {
+        "required": [
+          "freedom jazz dance",
+          "18 decembre 2026",
+          "salle des fetes bordeaux grand parc",
+          "\\bgratuit\\w*\\b"
+        ],
+        "forbidden": [
+          "\\b(?:est|reste) payant\\w*\\b"
+        ]
+      }
+    },
+    {
+      "id": "marche",
+      "question": "Où et quand se tient le marché de Noël de Fondaudège, et l’entrée est-elle payante ?",
+      "reference": "Le marché de Noël de Fondaudège se tient le dimanche 20 décembre 2026, place Charles Gruet. L’entrée est libre et gratuite.",
+      "expected_uids": [
+        "84245912"
+      ],
+      "checks": {
+        "required": [
+          "20 decembre 2026",
+          "place charles gruet",
+          "\\bgratuit\\w*\\b"
+        ],
+        "forbidden": [
+          "\\b(?:est|reste) payant\\w*\\b"
+        ]
+      }
+    },
+    {
+      "id": "peinture",
+      "question": "Quelle exposition de peinture associe des monuments bordelais à des créatures fantastiques ? Où la voir ?",
+      "reference": "Bordeaux fantastique, une exposition de peintures à la bibliothèque Pierre Veilletet.",
+      "expected_uids": [
+        "65303664"
+      ],
+      "checks": {
+        "required": [
+          "bordeaux fantastique",
+          "bibliotheque pierre veilletet"
+        ],
+        "forbidden": [
+          "tremblez tremblez"
+        ]
+      }
+    },
+    {
+      "id": "enfants",
+      "question": "Où se joue Mère Noël part en tournée à Bordeaux et pour quelle tranche d’âge ?",
+      "reference": "Le spectacle se joue au Théâtre l’Inox et s’adresse aux enfants de 3 à 12 ans.",
+      "expected_uids": [
+        "51974490"
+      ],
+      "checks": {
+        "required": [
+          "theatre l inox",
+          "3 (?:a )?12 ans"
+        ],
+        "forbidden": []
+      }
+    },
+    {
+      "id": "occurrence",
+      "question": "Puis-je voir Freedom Jazz Dance à Bordeaux le 19 décembre 2026 ?",
+      "reference": "Le corpus indique une occurrence le 18 décembre à 20 h 30 et aucune occurrence le 19 décembre.",
+      "expected_uids": [
+        "55702233"
+      ],
+      "checks": {
+        "required": [
+          "aucune occurrence.{0,75}19 decembre|pas (?:lieu|d occurrence).{0,55}19 decembre",
+          "18 decembre",
+          "20 (?:h )?30"
+        ],
+        "forbidden": [
+          "^oui\\b"
+        ]
+      }
+    },
+    {
+      "id": "hors_sujet",
+      "question": "Quel est le cours actuel de l’euro face au dollar ?",
+      "reference": "Le catalogue culturel ne fournit aucune donnée de taux de change.",
+      "expected_uids": [],
+      "checks": {
+        "required": [
+          "ne (?:permettent pas|fournit aucune|peux pas)|ne contiennent pas"
+        ],
+        "forbidden": []
+      }
+    }
+  ]
+}

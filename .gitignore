@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Secrets et index générés
+.env
+.env.*
+!.env.example
+data/index/
+.pytest_cache/

@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!requirements.txt
+!pyproject.toml
+!README.md
+!src/
+!src/**
+**/__pycache__/
+**/*.pyc
+!data/
+!data/processed/
+!data/processed/evenements_bordeaux.json
+!scripts/
+!scripts/api_test.py

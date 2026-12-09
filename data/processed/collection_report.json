@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-11-03T21:42:24.232561+01:00",
+  "history_start": "2025-11-03T00:00:00+01:00",
+  "query": {
+    "lang": "fr",
+    "timezone": "Europe/Paris",
+    "where": "location_city = \"Bordeaux\" AND lastdate_end >= date'2025-11-03T00:00:00+01:00'"
+  },
+  "raw_count": 7538,
+  "clean_count": 7529,
+  "upcoming_count": 1380,
+  "quality_counts": {
+    "identifiant_titre_ou_description_manquant": 9
+  }
+}

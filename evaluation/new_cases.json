@@ -1,0 +1,48 @@
+{
+  "reference_time": "2026-12-04T10:00:00+01:00",
+  "corpus_sha256": "095d20c859341288f48ce00bd1e92e7b48b653f2c78a4604a04c17e63199dc09",
+  "cases": [
+    {
+      "id": "quinconces",
+      "question": "Sur quelle place se trouve le Marché de Noël de Bordeaux (le grand marché du centre-ville) ?",
+      "reference": "Le Marché de Noël de Bordeaux se tient place des Quinconces.",
+      "expected_uids": [
+        "20724859"
+      ],
+      "checks": {
+        "required": [
+          "place des quinconces"
+        ],
+        "forbidden": []
+      }
+    },
+    {
+      "id": "felins",
+      "question": "Où voir l’exposition Félins à Bordeaux ?",
+      "reference": "L’exposition Félins se tient au Muséum de Bordeaux – sciences et nature.",
+      "expected_uids": [
+        "28784781"
+      ],
+      "checks": {
+        "required": [
+          "museum de bordeaux"
+        ],
+        "forbidden": []
+      }
+    },
+    {
+      "id": "parents",
+      "question": "Quel est le tarif indiqué pour Mère Noël part en tournée pour les moins de 12 ans ?",
+      "reference": "Le tarif indiqué pour les moins de 12 ans est de 13 €.",
+      "expected_uids": [
+        "51974490"
+      ],
+      "checks": {
+        "required": [
+          "13 (?:euros? )?(?:pour )?les moins de 12 ans|moins de 12 ans.{0,45}\\b13\\b"
+        ],
+        "forbidden": []
+      }
+    }
+  ]
+}

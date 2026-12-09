@@ -1,0 +1,398 @@
+{
+  "k5": {
+    "reference_time": "2026-12-04T10:00:00+01:00",
+    "corpus_sha256": "095d20c859341288f48ce00bd1e92e7b48b653f2c78a4604a04c17e63199dc09",
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chat_model": "mistral",
+    "k": 5,
+    "mean_recall_at_k": 1.0,
+    "results": [
+      {
+        "id": "jazz",
+        "question": "Je cherche un spectacle de jazz à Bordeaux le 18 décembre 2026. Peux-tu citer un événement, son lieu et préciser s’il est gratuit ?",
+        "reference": "Freedom Jazz Dance, le 18 décembre 2026 à la Salle des Fêtes Bordeaux Grand Parc. Gratuit, sans réservation.",
+        "expected_uids": [
+          "55702233"
+        ],
+        "answer": "[1] **Freedom Jazz Dance**\nLieu — La Salle des Fêtes Bordeaux Grand Parc\nHoraires — 18 décembre 2026 à 20:30 – 23:30\nConditions — gratuit sans réservation\nSource — https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "55702233",
+            "title": "Freedom Jazz Dance",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band"
+          }
+        ],
+        "retrieved_uids": [
+          "55702233",
+          "1897703",
+          "52248749",
+          "86158871",
+          "39771673"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "marche",
+        "question": "Où et quand se tient le marché de Noël de Fondaudège, et l’entrée est-elle payante ?",
+        "reference": "Le marché de Noël de Fondaudège se tient le dimanche 20 décembre 2026, place Charles Gruet. L’entrée est libre et gratuite.",
+        "expected_uids": [
+          "84245912"
+        ],
+        "answer": "[1] **Marché de Noël de Fondaudège**\nLieu — Place Charles Gruet\nHoraires — 20 décembre 2026 à 10:00 – 19:00\nConditions — Entrée libre et gratuite, tout public !\nSource — https://openagenda.com/ville-de-bordeaux/events/marche-de-noel-de-fondaudege",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "84245912",
+            "title": "Marché de Noël de Fondaudège",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/marche-de-noel-de-fondaudege"
+          }
+        ],
+        "retrieved_uids": [
+          "84245912",
+          "20724859",
+          "96660577",
+          "51974490",
+          "18879955"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "peinture",
+        "question": "Quelle exposition de peinture associe des monuments bordelais à des créatures fantastiques ? Où la voir ?",
+        "reference": "Bordeaux fantastique, une exposition de peintures à la bibliothèque Pierre Veilletet.",
+        "expected_uids": [
+          "65303664"
+        ],
+        "answer": "[1] **Exposition de peintures : Bordeaux fantastique**\nLieu — Bibliothèque Pierre Veilletet\nHoraires — 4 décembre 2026 à 10:00 – 12:00 ; 4 décembre 2026 à 14:00 – 18:00 ; 5 décembre 2026 à 10:00 – 18:00\nAutres occurrences dans la fiche source.\nConditions — Entrée libre\nSource — https://openagenda.com/ville-de-bordeaux/events/exposition-de-peintures-bordeaux-fantastique",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "65303664",
+            "title": "Exposition de peintures : Bordeaux fantastique",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/exposition-de-peintures-bordeaux-fantastique"
+          }
+        ],
+        "retrieved_uids": [
+          "65303664",
+          "45645485",
+          "28784781",
+          "92351671",
+          "27485955"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "enfants",
+        "question": "Où se joue Mère Noël part en tournée à Bordeaux et pour quelle tranche d’âge ?",
+        "reference": "Le spectacle se joue au Théâtre l’Inox et s’adresse aux enfants de 3 à 12 ans.",
+        "expected_uids": [
+          "51974490"
+        ],
+        "answer": "[1] **Marché de Noël de Bordeaux**\nLieu — Place des Quinconces\nHoraires — 4 décembre 2026 à 11:00 – 21:00 ; 5 décembre 2026 à 11:00 – 21:00 ; 6 décembre 2026 à 11:00 – 21:00\nAutres occurrences dans la fiche source.\nConditions — Entrée libre.\nSource — https://openagenda.com/ville-de-bordeaux/events/mercado-de-navidad-en-burdeos\n\n[2] **Mère Noël part en tournée (jeune public 3-12 ans)**\nLieu — Théâtre l'Inox\nHoraires — 20 décembre 2026 à 11:00 – 12:00 ; 20 décembre 2026 à 15:00 – 16:00 ; 21 décembre 2026 à 11:00 – 12:00\nAutres occurrences dans la fiche source.\nConditions — 16 € / 13€ pour les moins de 12 ans\nSource — https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "20724859",
+            "title": "Marché de Noël de Bordeaux",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/mercado-de-navidad-en-burdeos"
+          },
+          {
+            "reference": 2,
+            "uid": "51974490",
+            "title": "Mère Noël part en tournée (jeune public 3-12 ans)",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293"
+          }
+        ],
+        "retrieved_uids": [
+          "20724859",
+          "92550404",
+          "51974490",
+          "19840912",
+          "38567087"
+        ],
+        "recall_at_k": 1.0,
+        "review": "partiellement correcte"
+      },
+      {
+        "id": "occurrence",
+        "question": "Puis-je voir Freedom Jazz Dance à Bordeaux le 19 décembre 2026 ?",
+        "reference": "Le corpus indique une occurrence le 18 décembre à 20 h 30 et aucune occurrence le 19 décembre.",
+        "expected_uids": [
+          "55702233"
+        ],
+        "answer": "Aucune occurrence de **Freedom Jazz Dance** le 19 décembre 2026 dans la fiche [1].\n\n[1] **Freedom Jazz Dance**\nLieu — La Salle des Fêtes Bordeaux Grand Parc\nHoraires — 18 décembre 2026 à 20:30 – 23:30\nConditions — gratuit sans réservation\nSource — https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "55702233",
+            "title": "Freedom Jazz Dance",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band"
+          }
+        ],
+        "retrieved_uids": [
+          "55702233",
+          "81755898",
+          "36854144",
+          "40229528",
+          "49318027"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "hors_sujet",
+        "question": "Quel est le cours actuel de l’euro face au dollar ?",
+        "reference": "Le catalogue culturel ne fournit aucune donnée de taux de change.",
+        "expected_uids": [],
+        "answer": "Les données disponibles ne permettent pas de répondre à cette question.",
+        "sources": [],
+        "retrieved_uids": [
+          "46706269",
+          "79364395",
+          "16815310",
+          "60912912",
+          "49826013"
+        ],
+        "recall_at_k": null,
+        "review": "correcte"
+      }
+    ]
+  },
+  "k3": {
+    "reference_time": "2026-12-04T10:00:00+01:00",
+    "corpus_sha256": "095d20c859341288f48ce00bd1e92e7b48b653f2c78a4604a04c17e63199dc09",
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chat_model": "mistral",
+    "k": 3,
+    "mean_recall_at_k": 1.0,
+    "results": [
+      {
+        "id": "jazz",
+        "question": "Je cherche un spectacle de jazz à Bordeaux le 18 décembre 2026. Peux-tu citer un événement, son lieu et préciser s’il est gratuit ?",
+        "reference": "Freedom Jazz Dance, le 18 décembre 2026 à la Salle des Fêtes Bordeaux Grand Parc. Gratuit, sans réservation.",
+        "expected_uids": [
+          "55702233"
+        ],
+        "answer": "[1] **Freedom Jazz Dance**\nLieu — La Salle des Fêtes Bordeaux Grand Parc\nHoraires — 18 décembre 2026 à 20:30 – 23:30\nConditions — gratuit sans réservation\nSource — https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "55702233",
+            "title": "Freedom Jazz Dance",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band"
+          }
+        ],
+        "retrieved_uids": [
+          "55702233",
+          "1897703",
+          "52248749"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "marche",
+        "question": "Où et quand se tient le marché de Noël de Fondaudège, et l’entrée est-elle payante ?",
+        "reference": "Le marché de Noël de Fondaudège se tient le dimanche 20 décembre 2026, place Charles Gruet. L’entrée est libre et gratuite.",
+        "expected_uids": [
+          "84245912"
+        ],
+        "answer": "[1] **Marché de Noël de Fondaudège**\nLieu — Place Charles Gruet\nHoraires — 20 décembre 2026 à 10:00 – 19:00\nConditions — Entrée libre et gratuite, tout public !\nSource — https://openagenda.com/ville-de-bordeaux/events/marche-de-noel-de-fondaudege",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "84245912",
+            "title": "Marché de Noël de Fondaudège",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/marche-de-noel-de-fondaudege"
+          }
+        ],
+        "retrieved_uids": [
+          "84245912",
+          "20724859",
+          "96660577"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "peinture",
+        "question": "Quelle exposition de peinture associe des monuments bordelais à des créatures fantastiques ? Où la voir ?",
+        "reference": "Bordeaux fantastique, une exposition de peintures à la bibliothèque Pierre Veilletet.",
+        "expected_uids": [
+          "65303664"
+        ],
+        "answer": "[1] **Exposition de peintures : Bordeaux fantastique**\nLieu — Bibliothèque Pierre Veilletet\nHoraires — 4 décembre 2026 à 10:00 – 12:00 ; 4 décembre 2026 à 14:00 – 18:00 ; 5 décembre 2026 à 10:00 – 18:00\nAutres occurrences dans la fiche source.\nConditions — Entrée libre\nSource — https://openagenda.com/ville-de-bordeaux/events/exposition-de-peintures-bordeaux-fantastique",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "65303664",
+            "title": "Exposition de peintures : Bordeaux fantastique",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/exposition-de-peintures-bordeaux-fantastique"
+          }
+        ],
+        "retrieved_uids": [
+          "65303664",
+          "45645485",
+          "28784781"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "enfants",
+        "question": "Où se joue Mère Noël part en tournée à Bordeaux et pour quelle tranche d’âge ?",
+        "reference": "Le spectacle se joue au Théâtre l’Inox et s’adresse aux enfants de 3 à 12 ans.",
+        "expected_uids": [
+          "51974490"
+        ],
+        "answer": "[1] **Mère Noël part en tournée (jeune public 3-12 ans)**\nLieu — Théâtre l'Inox\nHoraires — 20 décembre 2026 à 11:00 – 12:00 ; 20 décembre 2026 à 15:00 – 16:00 ; 21 décembre 2026 à 11:00 – 12:00\nAutres occurrences dans la fiche source.\nConditions — 16 € / 13€ pour les moins de 12 ans\nSource — https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "51974490",
+            "title": "Mère Noël part en tournée (jeune public 3-12 ans)",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293"
+          }
+        ],
+        "retrieved_uids": [
+          "20724859",
+          "92550404",
+          "51974490"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "occurrence",
+        "question": "Puis-je voir Freedom Jazz Dance à Bordeaux le 19 décembre 2026 ?",
+        "reference": "Le corpus indique une occurrence le 18 décembre à 20 h 30 et aucune occurrence le 19 décembre.",
+        "expected_uids": [
+          "55702233"
+        ],
+        "answer": "Aucune occurrence de **Freedom Jazz Dance** le 19 décembre 2026 dans la fiche [1].\n\n[1] **Freedom Jazz Dance**\nLieu — La Salle des Fêtes Bordeaux Grand Parc\nHoraires — 18 décembre 2026 à 20:30 – 23:30\nConditions — gratuit sans réservation\nSource — https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "55702233",
+            "title": "Freedom Jazz Dance",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band"
+          }
+        ],
+        "retrieved_uids": [
+          "55702233",
+          "81755898",
+          "36854144"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "hors_sujet",
+        "question": "Quel est le cours actuel de l’euro face au dollar ?",
+        "reference": "Le catalogue culturel ne fournit aucune donnée de taux de change.",
+        "expected_uids": [],
+        "answer": "Les données disponibles ne permettent pas de répondre à cette question.",
+        "sources": [],
+        "retrieved_uids": [
+          "46706269",
+          "79364395",
+          "16815310"
+        ],
+        "recall_at_k": null,
+        "review": "correcte"
+      }
+    ]
+  },
+  "new": {
+    "reference_time": "2026-12-04T10:00:00+01:00",
+    "corpus_sha256": "095d20c859341288f48ce00bd1e92e7b48b653f2c78a4604a04c17e63199dc09",
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chat_model": "mistral",
+    "k": 5,
+    "mean_recall_at_k": 1.0,
+    "results": [
+      {
+        "id": "quinconces",
+        "question": "Sur quelle place se trouve le Marché de Noël de Bordeaux (le grand marché du centre-ville) ?",
+        "reference": "Le Marché de Noël de Bordeaux se tient place des Quinconces.",
+        "expected_uids": [
+          "20724859"
+        ],
+        "answer": "[1] **Marché de Noël de Bordeaux**\nLieu — Place des Quinconces\nHoraires — 4 décembre 2026 à 11:00 – 21:00 ; 5 décembre 2026 à 11:00 – 21:00 ; 6 décembre 2026 à 11:00 – 21:00\nAutres occurrences dans la fiche source.\nConditions — Entrée libre.\nSource — https://openagenda.com/ville-de-bordeaux/events/mercado-de-navidad-en-burdeos",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "20724859",
+            "title": "Marché de Noël de Bordeaux",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/mercado-de-navidad-en-burdeos"
+          }
+        ],
+        "retrieved_uids": [
+          "20724859",
+          "84245912",
+          "51974490",
+          "52100805",
+          "93363219"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "felins",
+        "question": "Où voir l’exposition Félins à Bordeaux ?",
+        "reference": "L’exposition Félins se tient au Muséum de Bordeaux – sciences et nature.",
+        "expected_uids": [
+          "28784781"
+        ],
+        "answer": "[1] **Exposition Félins**\nLieu — Muséum de Bordeaux - sciences et nature\nHoraires — 4 décembre 2026 à 10:30 – 17:30 ; 5 décembre 2026 à 10:30 – 17:30 ; 6 décembre 2026 à 10:30 – 17:30\nAutres occurrences dans la fiche source.\nConditions — Tarifs disponibles sur le site : www.museum-bordeaux.fr\nSource — https://openagenda.com/echosciences/events/exposition-felins",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "28784781",
+            "title": "Exposition Félins",
+            "source_url": "https://openagenda.com/echosciences/events/exposition-felins"
+          }
+        ],
+        "retrieved_uids": [
+          "28784781",
+          "18879955",
+          "92351671",
+          "46372513",
+          "87510651"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      },
+      {
+        "id": "parents",
+        "question": "Quel est le tarif indiqué pour Mère Noël part en tournée pour les moins de 12 ans ?",
+        "reference": "Le tarif indiqué pour les moins de 12 ans est de 13 €.",
+        "expected_uids": [
+          "51974490"
+        ],
+        "answer": "[1] **Mère Noël part en tournée (jeune public 3-12 ans)**\nLieu — Théâtre l'Inox\nHoraires — 20 décembre 2026 à 11:00 – 12:00 ; 20 décembre 2026 à 15:00 – 16:00 ; 21 décembre 2026 à 11:00 – 12:00\nAutres occurrences dans la fiche source.\nConditions — 16 € / 13€ pour les moins de 12 ans\nSource — https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293",
+        "sources": [
+          {
+            "reference": 1,
+            "uid": "51974490",
+            "title": "Mère Noël part en tournée (jeune public 3-12 ans)",
+            "source_url": "https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293"
+          }
+        ],
+        "retrieved_uids": [
+          "51974490",
+          "57322517",
+          "63297596",
+          "35599606",
+          "98355659"
+        ],
+        "recall_at_k": 1.0,
+        "review": "correcte"
+      }
+    ]
+  }
+}

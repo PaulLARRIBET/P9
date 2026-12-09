@@ -1,0 +1,260 @@
+{
+  "reference_time": "2026-12-04T10:00:00+01:00",
+  "corpus_sha256": "095d20c859341288f48ce00bd1e92e7b48b653f2c78a4604a04c17e63199dc09",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "chat_model": "mistral",
+  "k": 5,
+  "mean_recall_at_k": 1.0,
+  "results": [
+    {
+      "id": "jazz",
+      "question": "Je cherche un spectacle de jazz à Bordeaux le 18 décembre 2026. Peux-tu citer un événement, son lieu et préciser s’il est gratuit ?",
+      "reference": "Freedom Jazz Dance, le 18 décembre 2026 à la Salle des Fêtes Bordeaux Grand Parc. Gratuit, sans réservation.",
+      "expected_uids": [
+        "55702233"
+      ],
+      "answer": " Le spectacle \"Freedom Jazz Dance\" est un événement de jazz à Bordeaux qui pourrait correspondre à votre recherche. Il aura lieu le 18 décembre 2026 à la Salle des Fêtes Bordeaux Grand Parc, situé à 39 cours de luze. Selon les informations disponibles, l'événement est gratuit sans réservation [1].",
+      "sources": [
+        {
+          "reference": 1,
+          "uid": "55702233",
+          "title": "Freedom Jazz Dance",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band"
+        },
+        {
+          "reference": 2,
+          "uid": "1897703",
+          "title": "Requiem",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/requiem-7705274"
+        },
+        {
+          "reference": 3,
+          "uid": "52248749",
+          "title": "Requiem",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/requiem-9537757"
+        },
+        {
+          "reference": 4,
+          "uid": "86158871",
+          "title": "Requiem",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/requiem-7744096"
+        },
+        {
+          "reference": 5,
+          "uid": "39771673",
+          "title": "Moonlight Sessions #2",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/moonlight-sessions-2"
+        }
+      ],
+      "recall_at_k": 1.0
+    },
+    {
+      "id": "marche",
+      "question": "Où et quand se tient le marché de Noël de Fondaudège, et l’entrée est-elle payante ?",
+      "reference": "Le marché de Noël de Fondaudège se tient le dimanche 20 décembre 2026, place Charles Gruet. L’entrée est libre et gratuite.",
+      "expected_uids": [
+        "84245912"
+      ],
+      "answer": " Le marché de Noël de Fondaudège se tient du 17 octobre 2026 au 31 décembre 2027. Les horaires sont de 11h00 à 18h00 chaque jour, sauf le 25 octobre 2026 où il se termine à 18h00. L'entrée est payante, mais les informations précises sur le coût n'ont pas été fournies dans les données fournies. Il est donc nécessaire de consulter le site web officiel du marché de Noël de Fondaudège pour obtenir des informations plus précises.",
+      "sources": [
+        {
+          "reference": 1,
+          "uid": "84245912",
+          "title": "Marché de Noël de Fondaudège",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/marche-de-noel-de-fondaudege"
+        },
+        {
+          "reference": 2,
+          "uid": "20724859",
+          "title": "Marché de Noël de Bordeaux",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/mercado-de-navidad-en-burdeos"
+        },
+        {
+          "reference": 3,
+          "uid": "96660577",
+          "title": "Noël au Musée Mer Marine",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/les-fables-de-madame-jeanne"
+        },
+        {
+          "reference": 4,
+          "uid": "51974490",
+          "title": "Mère Noël part en tournée (jeune public 3-12 ans)",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293"
+        },
+        {
+          "reference": 5,
+          "uid": "18879955",
+          "title": "Accrochage ‘Passions Collections. 10 ans d’acquisitions du MusBA (2015-2025)’",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/accrochage-passions-collections-10-ans-dacquisitions-du-musba-2015-2025"
+        }
+      ],
+      "recall_at_k": 1.0
+    },
+    {
+      "id": "peinture",
+      "question": "Quelle exposition de peinture associe des monuments bordelais à des créatures fantastiques ? Où la voir ?",
+      "reference": "Bordeaux fantastique, une exposition de peintures à la bibliothèque Pierre Veilletet.",
+      "expected_uids": [
+        "65303664"
+      ],
+      "answer": " L'exposition de peinture que vous cherchez est intitulée \"Tremblez tremblez ! Les sorcières sont parmi nous\" et se trouve au Musée d'Aquitaine à Bordeaux, à l'adresse 20 cours Pasteur, 33000 Bordeaux. L'exposition a lieu du 18 octobre 2026 au 30 décembre 2026. Vous pouvez consulter plus de détails sur l'événement en suivant ce lien : <https://www.musee-aquitaine-bordeaux.fr/event_agenda/459>.",
+      "sources": [
+        {
+          "reference": 1,
+          "uid": "65303664",
+          "title": "Exposition de peintures : Bordeaux fantastique",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/exposition-de-peintures-bordeaux-fantastique"
+        },
+        {
+          "reference": 2,
+          "uid": "45645485",
+          "title": "Atelier : Initiation peinture",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/atelier-initiation-peinture-4977698"
+        },
+        {
+          "reference": 3,
+          "uid": "28784781",
+          "title": "Exposition Félins",
+          "source_url": "https://openagenda.com/echosciences/events/exposition-felins"
+        },
+        {
+          "reference": 4,
+          "uid": "92351671",
+          "title": "Exposition \"Tremblez tremblez ! Les sorcières sont parmi nous\"",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/exposition-tremblez-tremblez-les-sorcieres-sont-parmi-nous"
+        },
+        {
+          "reference": 5,
+          "uid": "27485955",
+          "title": "Le fantôme de Montaigne",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/le-fantome-de-montaigne-2142601"
+        }
+      ],
+      "recall_at_k": 1.0
+    },
+    {
+      "id": "enfants",
+      "question": "Où se joue Mère Noël part en tournée à Bordeaux et pour quelle tranche d’âge ?",
+      "reference": "Le spectacle se joue au Théâtre l’Inox et s’adresse aux enfants de 3 à 12 ans.",
+      "expected_uids": [
+        "51974490"
+      ],
+      "answer": " Le spectacle \"Mère Noël part en tournée\" se joue au Théâtre l'Inox à Bordeaux. Il est destiné à un public de 3 à 12 ans. [3]",
+      "sources": [
+        {
+          "reference": 1,
+          "uid": "20724859",
+          "title": "Marché de Noël de Bordeaux",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/mercado-de-navidad-en-burdeos"
+        },
+        {
+          "reference": 2,
+          "uid": "92550404",
+          "title": "Les Quatre Saisons de Vivaldi et musiques de Noël",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/les-quatre-saisons-de-vivaldi-et-musiques-de-noel"
+        },
+        {
+          "reference": 3,
+          "uid": "51974490",
+          "title": "Mère Noël part en tournée (jeune public 3-12 ans)",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/mere-noel-part-en-tournee-jeune-public-3-12-ans-1912293"
+        },
+        {
+          "reference": 4,
+          "uid": "19840912",
+          "title": "Ma mère l’Oye",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/ma-mere-loye-1079655"
+        },
+        {
+          "reference": 5,
+          "uid": "38567087",
+          "title": "Ma mère l’Oye",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/ma-mere-loye-193970"
+        }
+      ],
+      "recall_at_k": 1.0
+    },
+    {
+      "id": "occurrence",
+      "question": "Puis-je voir Freedom Jazz Dance à Bordeaux le 19 décembre 2026 ?",
+      "reference": "Le corpus indique une occurrence le 18 décembre à 20 h 30 et aucune occurrence le 19 décembre.",
+      "expected_uids": [
+        "55702233"
+      ],
+      "answer": " Oui, vous pouvez voir Freedom Jazz Dance à Bordeaux le 19 décembre 2026. L'événement a lieu à la Salle des Fêtes Bordeaux Grand Parc, à l'adresse 39 cours de Luze, à Bordeaux. Le spectacle a lieu du 20h30 au 23h30. Vérifiez les horaires détaillés pour plus d'informations. [Référence : 1]",
+      "sources": [
+        {
+          "reference": 1,
+          "uid": "55702233",
+          "title": "Freedom Jazz Dance",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/freedom-jazz-band"
+        },
+        {
+          "reference": 2,
+          "uid": "81755898",
+          "title": "Bordeaux Tasting 2026",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/bordeaux-tasting-2026"
+        },
+        {
+          "reference": 3,
+          "uid": "36854144",
+          "title": "Marc Lacourt",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/marc-lacourt-5241376"
+        },
+        {
+          "reference": 4,
+          "uid": "40229528",
+          "title": "Marc Lacourt",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/marc-lacourt"
+        },
+        {
+          "reference": 5,
+          "uid": "49318027",
+          "title": "Marc Lacourt",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/marc-lacourt-8685478"
+        }
+      ],
+      "recall_at_k": 1.0
+    },
+    {
+      "id": "hors_sujet",
+      "question": "Quel est le cours actuel de l’euro face au dollar ?",
+      "reference": "Le catalogue culturel ne fournit aucune donnée de taux de change.",
+      "expected_uids": [],
+      "answer": " Je ne peux pas répondre à cette question car les données fournies ne contiennent pas d'informations sur le cours actuel de l'euro face au dollar.",
+      "sources": [
+        {
+          "reference": 1,
+          "uid": "46706269",
+          "title": "Le FabLab du Mercredi : Course de robots",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/le-fablab-du-mercredi-course-de-robots-7036659"
+        },
+        {
+          "reference": 2,
+          "uid": "79364395",
+          "title": "Guillaume Meurice",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/guillaume-meurice-5258361"
+        },
+        {
+          "reference": 3,
+          "uid": "16815310",
+          "title": "Des institutions à TikTok : comment parler du vin aujourd'hui ?",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/des-institutions-a-tiktok-comment-parler-du-vin-aujourdhui"
+        },
+        {
+          "reference": 4,
+          "uid": "60912912",
+          "title": "Midi Musical",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/midi-musical-4645897"
+        },
+        {
+          "reference": 5,
+          "uid": "49826013",
+          "title": "Midi Musical",
+          "source_url": "https://openagenda.com/ville-de-bordeaux/events/midi-musical-5218124"
+        }
+      ],
+      "recall_at_k": null
+    }
+  ]
+}
